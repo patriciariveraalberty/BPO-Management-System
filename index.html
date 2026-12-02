@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b50">
+  <title>BPO Management System</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-view="overview" aria-label="BPO Management System overview">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>BPO <small>management system</small></span>
+      </a>
+      <button class="role-switcher" id="role-switcher" type="button" aria-label="Switch demonstration role">
+        <span class="role-dot" id="role-dot">C</span>
+        <span id="role-label">Client workspace</span>
+        <span aria-hidden="true">⌄</span>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <p class="nav-heading">Workspace</p>
+        <button class="nav-item active" type="button" data-view="overview">Overview</button>
+        <button class="nav-item" type="button" data-view="projects">Projects <span class="nav-count" id="project-count">0</span></button>
+        <button class="nav-item" type="button" data-view="discover" id="discover-nav">Discover</button>
+        <button class="nav-item" type="button" data-view="requests" id="requests-nav" hidden>Requests <span class="nav-count" id="request-count">0</span></button>
+        <button class="nav-item" type="button" data-view="documents">Documents</button>
+        <button class="nav-item" type="button" data-view="messages">Messages</button>
+        <button class="nav-item" type="button" data-view="payments">Payments</button>
+        <button class="nav-item" type="button" data-view="quality">Quality</button>
+        <p class="nav-heading">Account</p>
+        <button class="nav-item" type="button" data-view="profile">My profile</button>
+        <button class="nav-item" type="button" data-view="support">Help &amp; support</button>
+      </nav>
+      <div class="sidebar-profile">
+        <div class="avatar" id="sidebar-avatar">JD</div>
+        <div>
+          <strong id="sidebar-name">Jordan Davis</strong>
+          <span id="sidebar-company">Acme Studio</span>
+        </div>
+        <button class="text-button" id="logout-button" type="button">Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" type="button" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb">Workspace / <strong id="breadcrumb-current">Overview</strong></div>
+        <div class="top-actions">
+          <label class="global-search">
+            <span class="sr-only">Global search</span>
+            <input id="global-search" type="search" placeholder="Search this workspace">
+          </label>
+          <button class="icon-button" id="notification-button" type="button" aria-label="Notifications">●</button>
+        </div>
+      </header>
+
+      <div class="content">
+        <div id="demo-banner" class="demo-banner">
+          <strong>Demonstration environment</strong>
+          <span>Authentication, messaging, documents, payment, and shipment are locally simulated. No real credentials or money are used.</span>
+        </div>
+
+        <section class="view active" id="view-overview"></section>
+        <section class="view" id="view-projects"></section>
+        <section class="view" id="view-discover"></section>
+        <section class="view" id="view-requests"></section>
+        <section class="view" id="view-documents"></section>
+        <section class="view" id="view-messages"></section>
+        <section class="view" id="view-payments"></section>
+        <section class="view" id="view-quality"></section>
+        <section class="view" id="view-profile"></section>
+        <section class="view" id="view-support"></section>
+      </div>
+    </main>
+  </div>
+
+  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h2 id="modal-title">Dialog</h2>
+          <p id="modal-subtitle"></p>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close dialog">×</button>
+      </div>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
