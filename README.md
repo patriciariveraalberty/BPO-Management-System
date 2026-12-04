@@ -67,9 +67,9 @@ No real password, credit-card, bank, shipping, or personal data should be entere
 See `docs/requirements-audit.md` for an honest requirement-by-requirement audit.
 
 ## Deployment
-GitHub Pages deployment URL: **PLACEHOLDER — to be added after publication**
+GitHub Pages deployment URL: https://patriciariveraalberty.github.io/BPO-Management-System/
+Repository URL: https://github.com/patriciariveraalberty/BPO-Management-System
 
-Repository URL: **PLACEHOLDER — to be added after repository creation**
 
 The project uses only `index.html`, CSS, JavaScript, and local assets. No backend or framework is required.
 
